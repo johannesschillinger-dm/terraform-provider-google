@@ -658,7 +658,7 @@ https://cloud.google.com/vpc/docs/using-routes#canipforward`,
 							Computed:         true,
 							Optional:         true,
 							DiffSuppressFunc: WorkbenchInstanceMetadataDiffSuppress,
-							Description:      `Optional. Custom metadata to apply to this instance.`,
+							Description:      `Optional. Custom metadata to apply to this instance. https://docs.cloud.google.com/vertex-ai/docs/workbench/instances/manage-metadata`,
 							Elem:             &schema.Schema{Type: schema.TypeString},
 						},
 						"network_interfaces": {
